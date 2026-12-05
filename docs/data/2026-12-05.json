@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-05",
+ "no": 1,
+ "data": {
+  "weather": [
+   {
+    "city": "北京",
+    "max": 5.9,
+    "min": 3.1,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "天津",
+    "max": 6.8,
+    "min": 3.2,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "石家庄",
+    "max": 6.9,
+    "min": 4.6,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "太原",
+    "max": 9.5,
+    "min": 2.1,
+    "desc": "阴"
+   },
+   {
+    "city": "呼和浩特",
+    "max": 7.9,
+    "min": 1.2,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "沈阳",
+    "max": -2.0,
+    "min": -5.4,
+    "desc": "小雪"
+   },
+   {
+    "city": "长春",
+    "max": -7.6,
+    "min": -11.9,
+    "desc": "小雪"
+   },
+   {
+    "city": "上海",
+    "max": 25.7,
+    "min": 17.5,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "南京",
+    "max": 26.3,
+    "min": 16.5,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "杭州",
+    "max": 28.4,
+    "min": 15.4,
+    "desc": "晴间多云"
+   },
+   {
+    "city": "合肥",
+    "max": 26.4,
+    "min": 16.9,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "福州",
+    "max": 29.7,
+    "min": 18.8,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "南昌",
+    "max": 27.7,
+    "min": 19.5,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "济南",
+    "max": 11.0,
+    "min": 5.2,
+    "desc": "阵雨"
+   },
+   {
+    "city": "郑州",
+    "max": 11.5,
+    "min": 7.6,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "武汉",
+    "max": 24.1,
+    "min": 15.0,
+    "desc": "雷阵雨"
+   },
+   {
+    "city": "长沙",
+    "max": 28.4,
+    "min": 20.9,
+    "desc": "阴"
+   },
+   {
+    "city": "广州",
+    "max": 28.9,
+    "min": 22.5,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "深圳",
+    "max": 28.7,
+    "min": 22.6,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "南宁",
+    "max": 28.7,
+    "min": 21.7,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "海口",
+    "max": 27.3,
+    "min": 22.1,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "重庆",
+    "max": 20.0,
+    "min": 12.7,
+    "desc": "雾"
+   },
+   {
+    "city": "成都",
+    "max": 19.4,
+    "min": 9.6,
+    "desc": "多云"
+   },
+   {
+    "city": "贵阳",
+    "max": 23.0,
+    "min": 14.0,
+    "desc": "晴"
+   },
+   {
+    "city": "昆明",
+    "max": 18.4,
+    "min": 8.9,
+    "desc": "晴"
+   },
+   {
+    "city": "拉萨",
+    "max": 11.1,
+    "min": -0.6,
+    "desc": "阴"
+   },
+   {
+    "city": "西安",
+    "max": 15.0,
+    "min": 6.1,
+    "desc": "雾"
+   },
+   {
+    "city": "兰州",
+    "max": 11.7,
+    "min": -2.6,
+    "desc": "阴"
+   },
+   {
+    "city": "西宁",
+    "max": 11.5,
+    "min": -2.9,
+    "desc": "阴"
+   },
+   {
+    "city": "银川",
+    "max": 7.8,
+    "min": -2.8,
+    "desc": "阴"
+   },
+   {
+    "city": "乌鲁木齐",
+    "max": -5.3,
+    "min": -9.1,
+    "desc": "小雪"
+   },
+   {
+    "city": "三亚",
+    "max": 29.2,
+    "min": 23.2,
+    "desc": "阴"
+   }
+  ],
+  "weibo": null,
+  "news": [
+   {
+    "title": "海南省“宪法宣传周”省级主场活动举办 - 央广网",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjcVItTGpLYWNkQlpMRmtQaTJhYkpNYWdEX0JhSEVxcTZTTEx0azRxU2tqRTI1Mk93bVozbFBvdW5BR2dBb3p1NVdROHhpWlBwZ0trOU5ibTVXWEhNb0pHUjdhY2FiNVUxcUdpYVZOOFg?oc=5",
+    "source": "央广网"
+   },
+   {
+    "title": "第十六届中国国际航空航天博览会组织多型参展飞机进行适应性飞行 - 中国日报网",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FRERYQUhYdUVqQV9hMG9jQTk4VS0wRFgtLXlOVHBiVEdWU1FtdlVVcGl4ME9VTHpkaW12UkVraFdpT2lPWmp2aGpqeTN5X2xyVjdOMWhBTzJvWWpzY1NKNjlIZnlSa1lTQmFvTDJucTFYeGRjSlpFdFNiQQ?oc=5",
+    "source": "中国日报网"
+   },
+   {
+    "title": "国务院安委会对沈海高速福鼎段隧道着火事故查处挂牌督办 - 新华网",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ0dtMGZiTkdMbjFwbkJ2eElfSUMxTk1QdUIyYks1bDdvYjV0NDh4NGZSN2JFbFp0WU1rcnNyOXk2SWlUQm1kblpYX1JvTnNNc3lYSEZMN0NkZnlLLXdPN3RNbW1HcHlxbE5xd0NQX0o1TGc3dVdPQkdSUmRsckREaWxEYw?oc=5",
+    "source": "新华网"
+   },
+   {
+    "title": "维护宪法权威弘扬宪法精神 - 求是",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhal8xZVFVdk04ZVh2Vk5JNkZWT0Uxb3hQbXZxQ0tNaEFXRDFxcU82SjJKYlFpZ3V1YkNYRkVwQU9fVEdCN0ZtWXBFLTZyVjV0OWd3MTlUZ1EwMWhibkNSUm5WVGdXZmRMdTVlbE44dEZkRkVaYmtUNERSRHQ?oc=5",
+    "source": "求是"
+   },
+   {
+    "title": "苏州工艺美术职业技术学院打造艺术特色“学思践创”法治育人新格局 - 紫牛新闻",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0bmRCLXZzSThlSjFFdmQwemdYMjZJdllfMG5BelNucnNnaGV3RGxFSGwteDNyQ2pSRk1fNl9CcDViQUUwd1YxTlJjZHB0bnk1T3ZCdi1HOWxUVkduYVpQZ0MweGdSV29sZ21TT2N6V2ZLelFSRnAtQw?oc=5",
+    "source": "紫牛新闻"
+   },
+   {
+    "title": "本周末南方气温将大面积创新高 华北黄淮等地将现雨雪转换 - 中国新闻网",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rWlNURFFrVDU0alNmZlZXTUlMbmVFSVM5T05UbmxydElEU2Z6LWhtSEdJTGs5RUpoZURRU05DakduLVk1Z3ZZZDZ5NmFOYk1yYzN2dGJseW1MSUY4UC1lVS11d28ta0xI?oc=5",
+    "source": "中国新闻网"
+   },
+   {
+    "title": "“中餐”盛宴鹭岛开席- 城事 - 东南网",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CdXdTV3VSVHY5QnU4ajBzU0NnS1RHMEwtajFoMW1ObmpKemFoV2M5WEtaSEkxRXo2QVRzQWpWeVdwVklyQWVDWDlpQzFtdHp5LXRsWXBSTmgzRmxTRlNJTw?oc=5",
+    "source": "东南网"
+   },
+   {
+    "title": "新华社快讯：海军参加第十六届中国航展舰艇编队抵达珠海 - 新华网",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YTE1UVE9lQXFwUHgtU1ZnT0EzRlAxQmhfQlFHRkl6YnE0QVEybUY0dVdoQkc0TU5PaS1jeWMxQklHS0laT3g5TjR5dEU2WmZPcWJEdHJFVWc4czJPdERwekdwb0gwaVN6cmdxSlVxVHc4MldXaGtJ?oc=5",
+    "source": "新华网"
+   }
+  ],
+  "prices": null,
+  "history": null,
+  "apod": null
+ }
+}
