@@ -99,21 +99,38 @@ def get_weather():
 
 
 # ---------------- 微博热搜 ----------------
-def get_weibo():
-    data = fetch("https://weibo.com/ajax/side/hotSearch",
-                 headers={"Referer": "https://weibo.com/"}, as_json=True)
+def _weibo_items(band_list):
     items = []
-    if data and isinstance(data.get("data"), dict):
-        for b in data["data"].get("band_list", [])[:10]:
-            word = b.get("word")
-            if word:
-                items.append({"title": word, "hot": b.get("num", "")})
-    if items:
-        return items
-    # 备用聚合源
-    data2 = fetch("https://api.vvhan.com/api/hotlist/wbHot", as_json=True)
-    if data2 and data2.get("data"):
-        for b in data2["data"][:10]:
+    for b in band_list or []:
+        word = b.get("word") or b.get("note") or b.get("name")
+        if word:
+            items.append({"title": word, "hot": b.get("num", "")})
+        if len(items) >= 10:
+            break
+    return items
+
+
+def get_weibo():
+    hdr = {"Referer": "https://weibo.com/"}
+    # 源 1：hot_band 接口（band_list）
+    d1 = fetch("https://weibo.com/ajax/statuses/hot_band",
+               headers=hdr, as_json=True)
+    if d1 and isinstance(d1.get("data"), dict):
+        items = _weibo_items(d1["data"].get("band_list"))
+        if items:
+            return items
+    # 源 2：side/hotSearch 接口（realtime）
+    d2 = fetch("https://weibo.com/ajax/side/hotSearch",
+               headers=hdr, as_json=True)
+    if d2 and isinstance(d2.get("data"), dict):
+        items = _weibo_items(d2["data"].get("realtime"))
+        if items:
+            return items
+    # 源 3：备用聚合源
+    d3 = fetch("https://api.vvhan.com/api/hotlist/wbHot", as_json=True)
+    items = []
+    if d3 and d3.get("data"):
+        for b in d3["data"][:10]:
             t = b.get("title")
             if t:
                 items.append({"title": t, "hot": b.get("hot", "")})
@@ -185,6 +202,18 @@ def get_prices():
                             ["regularMarketPrice"])
             except Exception:
                 val = None
+        if val is None and sym == "xauusd":
+            data = fetch("https://api.gold-api.com/price/XAU", as_json=True)
+            try:
+                val = float(data["price"])
+            except Exception:
+                val = None
+        if val is None and sym == "usdcny":
+            data = fetch("https://open.er-api.com/v6/latest/USD", as_json=True)
+            try:
+                val = float(data["rates"]["CNY"])
+            except Exception:
+                val = None
         if val is not None:
             out.append({"name": label, "value": f"{val:.{nd}f}"})
     return out or None
@@ -195,7 +224,9 @@ def get_history(today):
     # 首选 Wikimedia 官方 onthisday 接口
     url = (f"https://api.wikimedia.org/feed/v1/wikipedia/zh/onthisday/"
            f"events/{today.month:02d}/{today.day:02d}")
-    data = fetch(url, as_json=True)
+    data = fetch(url, as_json=True,
+                 headers={"User-Agent": "TimeMuseumBot/1.0 "
+                          "(https://github.com/yztutu/time-museum)"})
     if data and data.get("events"):
         items = []
         for ev in data["events"]:
@@ -210,7 +241,8 @@ def get_history(today):
     title = f"{today.month}月{today.day}日"
     url = ("https://zh.wikipedia.org/w/index.php?title=" +
            urllib.request.quote(title) + "&action=raw")
-    text = fetch(url)
+    text = fetch(url, headers={"User-Agent": "TimeMuseumBot/1.0 "
+                               "(https://github.com/yztutu/time-museum)"})
     if not text:
         return None
     m = re.search(r"==\s*大事记\s*==(.*?)(?:\n==[^=]|\Z)", text, re.S)
