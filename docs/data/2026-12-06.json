@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-06",
+ "no": 2,
+ "data": {
+  "weather": [
+   {
+    "city": "北京",
+    "max": 4.2,
+    "min": -0.7,
+    "desc": "阵雪"
+   },
+   {
+    "city": "天津",
+    "max": 3.0,
+    "min": -1.7,
+    "desc": "中雪"
+   },
+   {
+    "city": "石家庄",
+    "max": 4.2,
+    "min": -0.9,
+    "desc": "阵雪"
+   },
+   {
+    "city": "太原",
+    "max": 3.7,
+    "min": 0.6,
+    "desc": "阵雪"
+   },
+   {
+    "city": "呼和浩特",
+    "max": 2.2,
+    "min": -5.9,
+    "desc": "阵雪"
+   },
+   {
+    "city": "沈阳",
+    "max": -2.8,
+    "min": -8.2,
+    "desc": "阴"
+   },
+   {
+    "city": "长春",
+    "max": -7.7,
+    "min": -12.7,
+    "desc": "小雪"
+   },
+   {
+    "city": "上海",
+    "max": 29.1,
+    "min": 17.4,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "南京",
+    "max": 17.7,
+    "min": 13.8,
+    "desc": "雷阵雨"
+   },
+   {
+    "city": "杭州",
+    "max": 29.1,
+    "min": 17.1,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "合肥",
+    "max": 19.9,
+    "min": 14.8,
+    "desc": "雷阵雨"
+   },
+   {
+    "city": "福州",
+    "max": 29.6,
+    "min": 21.4,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "南昌",
+    "max": 28.2,
+    "min": 21.2,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "济南",
+    "max": 4.7,
+    "min": 2.4,
+    "desc": "阵雨"
+   },
+   {
+    "city": "郑州",
+    "max": 6.8,
+    "min": 2.3,
+    "desc": "阵雨"
+   },
+   {
+    "city": "武汉",
+    "max": 18.3,
+    "min": 11.7,
+    "desc": "雷阵雨"
+   },
+   {
+    "city": "长沙",
+    "max": 29.0,
+    "min": 14.2,
+    "desc": "小雨"
+   },
+   {
+    "city": "广州",
+    "max": 30.3,
+    "min": 23.2,
+    "desc": "阴"
+   },
+   {
+    "city": "深圳",
+    "max": 30.2,
+    "min": 23.2,
+    "desc": "雾"
+   },
+   {
+    "city": "南宁",
+    "max": 30.4,
+    "min": 21.6,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "海口",
+    "max": 32.1,
+    "min": 23.5,
+    "desc": "阴"
+   },
+   {
+    "city": "重庆",
+    "max": 20.3,
+    "min": 12.1,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "成都",
+    "max": 19.7,
+    "min": 9.2,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "贵阳",
+    "max": 23.1,
+    "min": 13.7,
+    "desc": "晴"
+   },
+   {
+    "city": "昆明",
+    "max": 18.8,
+    "min": 9.2,
+    "desc": "晴"
+   },
+   {
+    "city": "拉萨",
+    "max": 13.2,
+    "min": 1.7,
+    "desc": "多云"
+   },
+   {
+    "city": "西安",
+    "max": 9.8,
+    "min": 5.8,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "兰州",
+    "max": 2.3,
+    "min": -2.2,
+    "desc": "阵雪"
+   },
+   {
+    "city": "西宁",
+    "max": 2.6,
+    "min": -4.3,
+    "desc": "中雪"
+   },
+   {
+    "city": "银川",
+    "max": 2.5,
+    "min": -2.7,
+    "desc": "阴"
+   },
+   {
+    "city": "乌鲁木齐",
+    "max": -7.4,
+    "min": -10.7,
+    "desc": "阴"
+   },
+   {
+    "city": "三亚",
+    "max": 29.3,
+    "min": 23.6,
+    "desc": "毛毛雨"
+   }
+  ],
+  "weibo": [
+   {
+    "title": "跟妈妈同住一个月听见衰老",
+    "hot": 410777
+   },
+   {
+    "title": "青稚粉丝质疑天霸假赛",
+    "hot": 305682
+   },
+   {
+    "title": "天问二号首次成功开展小行星采样",
+    "hot": 240737
+   },
+   {
+    "title": "王楚然尖叫之夜内场最忙的人",
+    "hot": 202529
+   },
+   {
+    "title": "沈腾站起来帮成毅解围",
+    "hot": 134040
+   },
+   {
+    "title": "沈海高速吉坑隧道火情处置最新通报",
+    "hot": 100541
+   },
+   {
+    "title": "逐玉年度剧王",
+    "hot": 73592
+   },
+   {
+    "title": "又有3550枚BTC被激活",
+    "hot": 72566
+   },
+   {
+    "title": "沈海高速隧道事故已致26人死亡",
+    "hot": 72208
+   },
+   {
+    "title": "鸿蒙手势舞究竟藏了多少黑科技",
+    "hot": 71342
+   }
+  ],
+  "news": [
+   {
+    "title": "沈海高速隧道着火事故逃生记：有车辆浓烟中鸣笛前出，有司乘百米冲刺回奔而出 - ThePaper.cn",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWYm1pUXRRRi1ENDJkdmh5OW1tUlNVRWVPeGJuVGNrYXVVYWdZVHF0ZmY0QTVFUWNVd1A0UkRURzhjdXItMUlZVXVTU0ZCX2RMYTFvVHlhMm1DNXlZdldqWA?oc=5",
+    "source": "ThePaper.cn"
+   },
+   {
+    "title": "“宪”在诵读 与法同行！2026年国家宪法日教育系统“宪法晨读”活动重庆分会场举行 - 华龙网",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IWWx0UjNnXzN1MkNJbTl3OW9tam56Tk1hc0tDSGxqYlhxNzF2N016cEp1THowRFVzMFpJNFlMSnQtRXo2cGY1ZDFkeFdWaHpvLXJBTC00d21xaHRVWFUxY05PZ1QzdHE4OG5N?oc=5",
+    "source": "华龙网"
+   },
+   {
+    "title": "海军参加第十六届中国航展舰艇编队抵达珠海 - 中国网",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hRUVnRDBZNVQyeXNkZ0ZxQmdCWVBwaVdwTmlHckdTR0E1S0JvMTQyTVRoOTNKOG9BQXVyeU5fWHFHMTNPMFBzYmN2ZHhweWJUNDRIV0J1b1JzUmRxU2RlZlpfalAxSXl2ZmdRdkYyYw?oc=5",
+    "source": "中国网"
+   },
+   {
+    "title": "苏州工艺美术职业技术学院打造艺术特色“学思践创”法治育人新格局 - 紫牛新闻",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0bmRCLXZzSThlSjFFdmQwemdYMjZJdllfMG5BelNucnNnaGV3RGxFSGwteDNyQ2pSRk1fNl9CcDViQUUwd1YxTlJjZHB0bnk1T3ZCdi1HOWxUVkduYVpQZ0MweGdSV29sZ21TT2N6V2ZLelFSRnAtQw?oc=5",
+    "source": "紫牛新闻"
+   },
+   {
+    "title": "庆祝中餐申遗成功，抖音非遗嘉年华·中餐季在厦门举办 - 经济参考报",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQTFIQ3Bxb3NzajdxdE12UnduWDBnRDZUaE9YckJZclFxaC1aMGdFdFFFZFREUHFuS1NxWWFDYTcxSUMybkdJYmRXQVNGMFV2d0RNQ2NQV0M5ekNqQ21WZ1AzX1l2MmNLSkJJclBUX2l2MkNrc1Vod2F5RWdNeFhJeg?oc=5",
+    "source": "经济参考报"
+   },
+   {
+    "title": "【法经学院】弘扬宪法精神 厚植法治根基 - 武汉科技大学",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tZzF6MWZaSjlibU1tSFF4UkQ1dVFlZ09Cd2FpUmJTOFdHMTNwSkxyd0NDc09qUEtKSXdGaUlHdkc5OWhnbHd4X1ZacElZZncwQWdfRm9vS3U?oc=5",
+    "source": "武汉科技大学"
+   },
+   {
+    "title": "中国航空工业集团将携370余项航空装备及技术产品亮相中国航展-欧时大参–欧时网 - 欧洲时报",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeTdicm9qNVkxQ0w5aTVRdHJvMW4zUXhUaWZJREtnLWcycjBQN21pbWF2bW1icUJoTm53WDdWWW5xVVE1RHJZcXQya0JSRE5LQ2NSVDNjVXhkRUhySmtTSTdCSnluZ25MQ2ZwdmstYjd0MkdqVDVrLUNZMGNtblBjaFROOXFzc1VkYW45WF9LM25JeTVqZ0E?oc=5",
+    "source": "欧洲时报"
+   },
+   {
+    "title": "2026年广州国际灯光节灯光产业交流活动举行 - 广州日报",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ISUN5MXZPTVowaWFLNm5lakN1em9vN2w0UndhOVZDOHp4SGtpYVZRZWZqNHNtczFJaFR0M05fN1ZsVVNZaW9NQTRPME1KbzhTX0FOY1lyQmtuYVFKZ3lyQWM4Uy1mUXBaY0o3SVVncks2aDBUN1E?oc=5",
+    "source": "广州日报"
+   }
+  ],
+  "prices": [
+   {
+    "name": "黄金（美元/盎司）",
+    "value": "3795.15"
+   },
+   {
+    "name": "美元兑人民币",
+    "value": "6.6806"
+   }
+  ],
+  "history": [
+   "2024年：敘利亞救國政府成功佔領荷姆斯市。",
+   "2021年：緬甸奈比多法院裁定前國務資政翁山蘇姬因涉嫌煽動叛亂等罪名判處4年有期徒刑，後減刑至2年。",
+   "2017年：美国总统宣布承认耶路撒冷为以色列首都。",
+   "2015年：内蒙古额济纳旗与甘肃金塔县的边界纠纷导致额济纳旗一检查站遇袭。",
+   "2013年：日本政府通過了《特定秘密保護法》。",
+   "2006年：美国国家航空航天局发布了探勘者号所拍摄的，表明火星表面可能有液态水的照片。",
+   "2005年：幾名村民在汕尾東洲事件中被槍擊致死。",
+   "2002年：中国科学家发现核反应堆中微子消失现象。"
+  ],
+  "apod": {
+   "title": "Painted Francolin in Bhigwan August 2025 by Tisha Mukherjee 02.jpg",
+   "desc": "Painted francolin (Francolinus pictus) in Bhigwan, Maharashtra, India",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Painted_Francolin_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg/960px-Painted_Francolin_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "media": "image",
+   "source": "维基共享资源 · 每日图片"
+  }
+ }
+}
