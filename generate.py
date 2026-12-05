@@ -265,19 +265,39 @@ def get_history(today):
     return items or None
 
 
-# ---------------- 今日一图（NASA APOD） ----------------
+# ---------------- 今日一图（NASA APOD，备用维基每日图片） ----------------
 def get_apod():
     data = fetch("https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY",
                  as_json=True)
-    if not data or not data.get("title"):
-        return None
-    url = data.get("url", "")
-    if data.get("media_type") == "video":
-        url = data.get("thumbnail_url") or url
-    return {"title": data.get("title", ""),
-            "desc": (data.get("explanation", "") or "")[:300],
-            "url": url,
-            "media": data.get("media_type", "image")}
+    if data and data.get("title"):
+        url = data.get("url", "")
+        if data.get("media_type") == "video":
+            url = data.get("thumbnail_url") or url
+        return {"title": data.get("title", ""),
+                "desc": (data.get("explanation", "") or "")[:300],
+                "url": url,
+                "media": data.get("media_type", "image"),
+                "source": "NASA APOD"}
+    # 备用：Wikimedia 每日特色图片（DEMO_KEY 在共享 IP 上常被限流）
+    now = datetime.now(TZ)
+    url = (f"https://api.wikimedia.org/feed/v1/wikipedia/en/featured/"
+           f"{now.year}/{now.month:02d}/{now.day:02d}")
+    data = fetch(url, as_json=True,
+                 headers={"User-Agent": "TimeMuseumBot/1.0 "
+                          "(https://github.com/yztutu/time-museum)"})
+    try:
+        img = data["image"]
+        thumb = (img.get("thumbnail") or {}).get("source", "")
+        orig = (img.get("originalImage") or {}).get("source", "")
+        desc = ((img.get("description") or {}).get("text") or "")[:300]
+        title = (img.get("title") or "每日图片").replace("File:", "")
+        if thumb or orig:
+            return {"title": title, "desc": desc,
+                    "url": thumb or orig, "media": "image",
+                    "source": "维基共享资源 · 每日图片"}
+    except Exception:
+        pass
+    return None
 
 
 # ---------------- 页面生成 ----------------
@@ -389,7 +409,7 @@ def render(today, no, data, index, prefix=""):
         body = (f'<img class="apod" src="{esc(ap["url"])}" alt="{esc(ap["title"])}">'
                 f'<p><b>{esc(ap["title"])}</b></p>'
                 f'<details><summary>展开说明</summary><p>{esc(ap["desc"])}</p></details>')
-        parts.append(card("🖼 今日一图", body, "NASA APOD"))
+        parts.append(card("🖼 今日一图", body, ap.get("source", "NASA APOD")))
     else:
         parts.append(card("🖼 今日一图", "<p>该展品今日缺失（数据源抓取失败）。</p>", "", True))
 
