@@ -1,0 +1,28 @@
+name: 每日展厅
+
+on:
+  schedule:
+    - cron: "30 15 * * *"   # 北京时间每天 23:30
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 生成今日展厅
+        run: python3 generate.py
+      - name: 提交并推送
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/
+          if git diff --cached --quiet; then
+            echo "没有变化，跳过提交"
+          else
+            git commit -m "🏛 时光博物馆：$(TZ=Asia/Shanghai date +%F) 展厅"
+            git push
+          fi
