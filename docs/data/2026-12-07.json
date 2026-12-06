@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-07",
+ "no": 3,
+ "data": {
+  "weather": [
+   {
+    "city": "北京",
+    "max": 0.2,
+    "min": -4.1,
+    "desc": "中雪"
+   },
+   {
+    "city": "天津",
+    "max": -0.5,
+    "min": -4.2,
+    "desc": "大雪"
+   },
+   {
+    "city": "石家庄",
+    "max": 1.3,
+    "min": -0.9,
+    "desc": "中雪"
+   },
+   {
+    "city": "太原",
+    "max": 2.7,
+    "min": -2.2,
+    "desc": "小雪"
+   },
+   {
+    "city": "呼和浩特",
+    "max": -3.7,
+    "min": -12.8,
+    "desc": "阴"
+   },
+   {
+    "city": "沈阳",
+    "max": -5.4,
+    "min": -13.9,
+    "desc": "大雪"
+   },
+   {
+    "city": "长春",
+    "max": -11.0,
+    "min": -21.2,
+    "desc": "中雪"
+   },
+   {
+    "city": "上海",
+    "max": 25.9,
+    "min": 13.4,
+    "desc": "阴"
+   },
+   {
+    "city": "南京",
+    "max": 14.3,
+    "min": 7.2,
+    "desc": "雷阵雨"
+   },
+   {
+    "city": "杭州",
+    "max": 26.4,
+    "min": 14.5,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "合肥",
+    "max": 15.1,
+    "min": 6.7,
+    "desc": "暴雨"
+   },
+   {
+    "city": "福州",
+    "max": 31.2,
+    "min": 20.5,
+    "desc": "雾"
+   },
+   {
+    "city": "南昌",
+    "max": 21.2,
+    "min": 12.2,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "济南",
+    "max": 2.0,
+    "min": -0.9,
+    "desc": "阵雪"
+   },
+   {
+    "city": "郑州",
+    "max": 2.4,
+    "min": 0.3,
+    "desc": "大雪"
+   },
+   {
+    "city": "武汉",
+    "max": 10.1,
+    "min": 4.7,
+    "desc": "阵雨"
+   },
+   {
+    "city": "长沙",
+    "max": 14.5,
+    "min": 7.7,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "广州",
+    "max": 29.4,
+    "min": 23.5,
+    "desc": "阵雨"
+   },
+   {
+    "city": "深圳",
+    "max": 28.7,
+    "min": 23.9,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "南宁",
+    "max": 30.5,
+    "min": 22.5,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "海口",
+    "max": 32.0,
+    "min": 24.8,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "重庆",
+    "max": 17.3,
+    "min": 10.6,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "成都",
+    "max": 14.5,
+    "min": 10.6,
+    "desc": "阴"
+   },
+   {
+    "city": "贵阳",
+    "max": 23.7,
+    "min": 10.5,
+    "desc": "阵雨"
+   },
+   {
+    "city": "昆明",
+    "max": 19.5,
+    "min": 9.6,
+    "desc": "阴"
+   },
+   {
+    "city": "拉萨",
+    "max": 10.5,
+    "min": -1.4,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "西安",
+    "max": 5.5,
+    "min": 2.6,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "兰州",
+    "max": 0.9,
+    "min": -2.5,
+    "desc": "小雪"
+   },
+   {
+    "city": "西宁",
+    "max": -3.8,
+    "min": -6.1,
+    "desc": "中雪"
+   },
+   {
+    "city": "银川",
+    "max": 2.0,
+    "min": -4.2,
+    "desc": "阴"
+   },
+   {
+    "city": "乌鲁木齐",
+    "max": -9.2,
+    "min": -12.6,
+    "desc": "阴"
+   },
+   {
+    "city": "三亚",
+    "max": 29.0,
+    "min": 24.6,
+    "desc": "毛毛雨"
+   }
+  ],
+  "weibo": [
+   {
+    "title": "赘婿出冠名权娶上亿千金",
+    "hot": 471870
+   },
+   {
+    "title": "孙颖莎把张本美和打到快哭了",
+    "hot": 312891
+   },
+   {
+    "title": "探访海南热带雨林国家公园",
+    "hot": 252382
+   },
+   {
+    "title": "田曦薇李一桐真的回不去了吗",
+    "hot": 115229
+   },
+   {
+    "title": "国乒混团颁奖仪式",
+    "hot": 62321
+   },
+   {
+    "title": "浪琴致歉",
+    "hot": 61522
+   },
+   {
+    "title": "微博年度汽车大选",
+    "hot": 61119
+   },
+   {
+    "title": "曝吃播邓炫疯假吃",
+    "hot": 61079
+   },
+   {
+    "title": "浪琴未官宣杨紫代言",
+    "hot": 60241
+   },
+   {
+    "title": "陆毅女儿长相酷似张家齐",
+    "hot": 59005
+   }
+  ],
+  "news": [
+   {
+    "title": "看图学习丨讴歌时代精神 抒发人民心声 总书记对文艺工作者提出这些希望 - 新华报业网",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpZ2N4SWJWUmx6Ni1EMFdGYWlRLTZUbmR3bnVnWVpZbGwxSkplTGNTeDlVTFBFUnhaM3VZeENjd3h4MDYxc25oQlRpaFMwbkJ2czVJMzRWajJSeDBSV0tialJ4ZVVTYjU0UWFB?oc=5",
+    "source": "新华报业网"
+   },
+   {
+    "title": "纽约万人集会为遇害华人厨师讨公道，纽约市长、马斯克发声 - 观察者网",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxSXZoeGM4dUpsWm5nSGRhVGt1bE9CYW1CNjMxS21PS2NqcVp4QTdLbjFCQmZRblNQQmN3NzRaVjdZMVp4OGZhZUwzWmR4bmFWcjJQNndSWkFUTWhna20wQ1pYUTY1YzU1Vk9XaFhxMDZESXM?oc=5",
+    "source": "观察者网"
+   },
+   {
+    "title": "多艘海军舰艇在第十六届中国航展向公众开放 - 新华网",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1ZYRlBMZXJ1M0pOS0NyeVhLakp1ZjRfT0twQzd2SU9DdU9iUUZxcGZlNVFXazBJbUFDNUFlM3psTGpWU0ZsdlY0MzNlVXVLQWNpZGxRYzJjT3p2dFFNRjdCUl9Sb0ZHbUU5VDc3UDdVWnRmMUNVMTdHR0VXMl9kNFVhNDlQZw?oc=5",
+    "source": "新华网"
+   },
+   {
+    "title": "伊朗捕获一架MQM-170型无人机 - 东方财富网",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ISy1tUFNjTV9aSlg2eWx0QkNOaGVfOEpsZGlla3RRVFM3b3lpTEw1NVQ4Y1VvbXRUODVjV1dxOFNxOVp4UFh4UzJ3Z0NzVExLbDVnUGVkNU1EMVAyUHJpdjJsbw?oc=5",
+    "source": "东方财富网"
+   },
+   {
+    "title": "哈马斯证实该组织军事负责人纳菲兹·萨比赫身亡 - 中国新闻网",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PX2VwVzlqM0tnaGQ5NEFmMWNxWldMVGFYWlpDa3puOVM0Q0VOVEw2VDJVU0JYTmZhNkppT3Y0NklyaFIzZ3Y1aFpRM1A1ZUVkOVUyNTczUWJHa2w0c3c5dWxEUHgwa1Ns?oc=5",
+    "source": "中国新闻网"
+   },
+   {
+    "title": "红墙遇白雪 故宫“上新”冬日限定美景 - 中国青年网",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mdFplc2FCWmwzcG50dUVOTDk0VDMwWU1mS3M5S2pMZ2tMRVNwelk5WTVId1lsdmRWbkpSNEtsaWlUUldManVodGRCdFlSR2F6WktDUFNqX2hVcms0anFBYlpoLXk5ZnpPd0N3?oc=5",
+    "source": "中国青年网"
+   },
+   {
+    "title": "三十载砺剑 珠海航展“蝶变”见证中国制造奇迹 - 东方财富网",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3VzIzQ1RiSlVId3BlSTk4VUJUT2Q3SzZOUmZyaXRtcmdBMGJzNzVUdFpDeEZ5cFZJQVNWRXphVlVTV3FOcGo3UFg0Q0hwV1RyeVJzMG1vZ0hfVFFuMWx3bg?oc=5",
+    "source": "东方财富网"
+   },
+   {
+    "title": "沈海高速福鼎段隧道着火事故追踪，客车部分生还者表示：驾驶员未在起始阶段打开车门让乘客及时逃离 - 每日经济新闻",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11RTBjTVJmbnZZc1FzbnFaRjQ0ZkVlcjhQdnA5STJhaDBpeWNEc1psVEg1c01FZmxLS2xfQWlRamRNYlhqVjVpQnVmRktVeGp6V0EwVUtCRXVWSnNrV3FwSURrTUJzQQ?oc=5",
+    "source": "每日经济新闻"
+   }
+  ],
+  "prices": [
+   {
+    "name": "黄金（美元/盎司）",
+    "value": "3795.15"
+   },
+   {
+    "name": "美元兑人民币",
+    "value": "6.6859"
+   }
+  ],
+  "history": [
+   "2024年：敘利亞反對派武裝勢力攻陷大馬士革，敘利亞阿拉伯共和國政府倒台。",
+   "2022年：由極右翼和退伍軍人組成的團伙因策劃在德國發動政變，冀望恢復德意志帝國未遂而被捕。",
+   "2015年：日本宇宙航空研究開發機構的太空探測器破曉號在首次嘗試失敗五年後，進入環繞金星的軌道，研究金星的大氣。",
+   "2007年：韩国河北精神号油轮与驳船碰撞，引起河北精神号漏油事故，成为韩国史上最严重的漏油事件。",
+   "2007年：響應當時陳水扁政府去蔣化之轉型正義政策，中正紀念堂大中至正之牌匾由中華民國教育部強制拆除。",
+   "2002年：伊拉克否认拥有大规模杀伤性武器，总统萨达姆向科威特人民道歉。",
+   "2001年：塔利班向坎大哈新政权缴械。",
+   "1999年：美国唱片业协会指控以点对点技术进行档案分享服务的Napster严重侵犯版权并且提出控诉。"
+  ],
+  "apod": {
+   "title": "Panixersee (Lag da Pigniu) boven Andiast. 26-09-2025. (d.j.b.) 09.jpg",
+   "desc": "Waterval boven de Panixersee (Lag da Pigniu) boven Andiast (Graubünden, Zwitserland).",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Panixersee_%28Lag_da_Pigniu%29_boven_Andiast._26-09-2025._%28d.j.b.%29_09.jpg/960px-Panixersee_%28Lag_da_Pigniu%29_boven_Andiast._26-09-2025._%28d.j.b.%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "media": "image",
+   "source": "维基共享资源 · 每日图片"
+  }
+ }
+}
