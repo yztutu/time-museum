@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-09",
+ "no": 5,
+ "data": {
+  "weather": [
+   {
+    "city": "北京",
+    "max": -2.7,
+    "min": -8.7,
+    "desc": "阴"
+   },
+   {
+    "city": "天津",
+    "max": -0.9,
+    "min": -5.7,
+    "desc": "阴"
+   },
+   {
+    "city": "石家庄",
+    "max": 1.8,
+    "min": -2.3,
+    "desc": "阴"
+   },
+   {
+    "city": "太原",
+    "max": 3.2,
+    "min": -3.3,
+    "desc": "阴"
+   },
+   {
+    "city": "呼和浩特",
+    "max": -5.1,
+    "min": -14.7,
+    "desc": "中雪"
+   },
+   {
+    "city": "沈阳",
+    "max": -9.0,
+    "min": -15.2,
+    "desc": "阴"
+   },
+   {
+    "city": "长春",
+    "max": -12.2,
+    "min": -22.3,
+    "desc": "阴"
+   },
+   {
+    "city": "上海",
+    "max": 10.3,
+    "min": 7.0,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "南京",
+    "max": 7.6,
+    "min": 3.2,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "杭州",
+    "max": 9.3,
+    "min": 7.0,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "合肥",
+    "max": 6.9,
+    "min": 3.0,
+    "desc": "阴"
+   },
+   {
+    "city": "福州",
+    "max": 18.0,
+    "min": 15.0,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "南昌",
+    "max": 9.2,
+    "min": 7.7,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "济南",
+    "max": 0.7,
+    "min": -3.7,
+    "desc": "阴"
+   },
+   {
+    "city": "郑州",
+    "max": 3.5,
+    "min": -1.5,
+    "desc": "阴"
+   },
+   {
+    "city": "武汉",
+    "max": 5.5,
+    "min": 2.3,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "长沙",
+    "max": 5.3,
+    "min": 3.4,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "广州",
+    "max": 24.1,
+    "min": 15.3,
+    "desc": "雷阵雨"
+   },
+   {
+    "city": "深圳",
+    "max": 25.3,
+    "min": 15.7,
+    "desc": "阵雨"
+   },
+   {
+    "city": "南宁",
+    "max": 22.7,
+    "min": 13.8,
+    "desc": "阴"
+   },
+   {
+    "city": "海口",
+    "max": 28.2,
+    "min": 23.3,
+    "desc": "雾"
+   },
+   {
+    "city": "重庆",
+    "max": 11.5,
+    "min": 8.0,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "成都",
+    "max": 11.8,
+    "min": 4.7,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "贵阳",
+    "max": 6.7,
+    "min": 3.4,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "昆明",
+    "max": 19.3,
+    "min": 9.2,
+    "desc": "晴"
+   },
+   {
+    "city": "拉萨",
+    "max": 6.6,
+    "min": -3.6,
+    "desc": "阴"
+   },
+   {
+    "city": "西安",
+    "max": 5.5,
+    "min": 0.4,
+    "desc": "阴"
+   },
+   {
+    "city": "兰州",
+    "max": 2.9,
+    "min": -5.5,
+    "desc": "雾"
+   },
+   {
+    "city": "西宁",
+    "max": -1.2,
+    "min": -10.6,
+    "desc": "小雪"
+   },
+   {
+    "city": "银川",
+    "max": 2.9,
+    "min": -4.5,
+    "desc": "阴"
+   },
+   {
+    "city": "乌鲁木齐",
+    "max": -9.4,
+    "min": -14.3,
+    "desc": "雾"
+   },
+   {
+    "city": "三亚",
+    "max": 29.8,
+    "min": 24.7,
+    "desc": "毛毛雨"
+   }
+  ],
+  "weibo": [
+   {
+    "title": "纽约又有2名亚裔遇袭",
+    "hot": 1171359
+   },
+   {
+    "title": "多部门介入顺丰货到付款乱象",
+    "hot": 871535
+   },
+   {
+    "title": "中国外贸彰显制造业大国硬核实力",
+    "hot": 648118
+   },
+   {
+    "title": "音乐平台疯狂收费的代价",
+    "hot": 535307
+   },
+   {
+    "title": "中国女性在日被殴打画面曝光",
+    "hot": 409452
+   },
+   {
+    "title": "后会友期",
+    "hot": 303220
+   },
+   {
+    "title": "在河南与历史撞个满怀",
+    "hot": 301792
+   },
+   {
+    "title": "黄景瑜看王楚然的眼神不像演的",
+    "hot": 296418
+   },
+   {
+    "title": "巴萨2比1曼城",
+    "hot": 294588
+   },
+   {
+    "title": "难怪柠萌老总一直感谢肖战",
+    "hot": 287923
+   }
+  ],
+  "news": [
+   {
+    "title": "浙江宣传丨文艺工作者的六重叩问 - 新蓝网",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lMGJwa0NTWFV1NXBya0h5bUdPZmpiTFhVakZ4YllzdTZ0VFpsOFExM0k2RDVEWUVkRl9MNWdiM3cxbHNmck5VX2RpR0RndlE?oc=5",
+    "source": "新蓝网"
+   },
+   {
+    "title": "习近平会见波兰总理图斯克 - 人民网",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yc01XODBVd05RWnktVXZmYWVZWmNxd3Z5cHl3dVVkSnZjZ2swNzVNVnlDOHB3dm54YkFQdG9yMFlTNWhPdGJ1cW1uWGJoWDd0YjlXTXotNmVnVzB1Zy1HcUljNVRDRm9aR3lzRkE5MA?oc=5",
+    "source": "人民网"
+   },
+   {
+    "title": "中俄蒙举行安全事务高级代表会晤 - 新华网",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5SSDZJbGo1LUplM2hyOFk5M2ZsZlo0QWt2TUJCNXRpNWdIcjk3TFFQckxKQnQxX2kxRi1nSzU1Qml2VHBRejdza09wcG1lOWFoOVRxVl96eW1Xb3JlU3BQa1l4MmZCTl83ZEVaa2daSE1ZVTFwbE5BU0h0U1cxZw?oc=5",
+    "source": "新华网"
+   },
+   {
+    "title": "梁杰财家属代理律师：各界帮助“难以置信”，盼案件推动修法 - 美国之音",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcndabDhIYmlpMlRfd1ctQmtLWE1seG5BNG04cUJsYW5sVHlzdndrMWtUZW0wdkcyTTFTMUlxQWZCNERIbWNTcEhYSmhuR2ZweDVtdVJwNDJNN3dubEhTOTJzd3kwYTdDZzJBaTRtaFc1ckwzMDNYZ1lma1Y0QmJRVWJPQ1Zib2JaR3NXZ3NJRkotX3NBd2fSAZgBQVVfeXFMTW8xdFY2SHV1dUJJRXRTb0lyZmpEeE9VMFJ0eURvNnJMT2RqSm5IX3hUVENXU2xhQVV5M05FZi11NFBwczRVNnNpQ29kdlBNUkU2MUxXM0Z5ZFNhLVRnUEllVExhSXFOaVoyX3BxYURPeV9RQU9LSF9kQ2pXTlNkejV2MzMweW0wR3ZpdVZFbVp0ZzNhZ0JfcHU?oc=5",
+    "source": "美国之音"
+   },
+   {
+    "title": "劲舞蓝天——专访参加第十六届中国航展的空军八一飞行表演队队员 - 新华网",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ1dxVURBUFZNejNpa1hDMGZzVG50Y2k4ZVJMdEdjbEdZeWFoeFFIOXdBcWhibDFJT2x2VWZzak1XQ3pWWHJfN0dmYl9sZnhkYWx0MTdHQ1pUUF84eHBGZ1FscXhOd201U29JNnZyNXJBbWNndVBIMm5SN0hUUFR4RDJDQQ?oc=5",
+    "source": "新华网"
+   },
+   {
+    "title": "外交部党委书记齐玉学习时报撰文：持之以恒推进外交战线全面从严治党 - ThePaper.cn",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oRnJOYnpiVVZ6XzR1TnBVak1VQ25rRGphUFhSZEFjbE9jS0J4a1FyWjFIRUpwU25vUjRfNE9EVm5JZDJ0MTVDSGVqVFpHRE1OYm5vQWY1VlQwVG8zM0xGVg?oc=5",
+    "source": "ThePaper.cn"
+   },
+   {
+    "title": "北京冻感十足最高气温将降至零下1℃ 今夜至明天白天再迎降雪 - 天气网",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2RFVoeGVBaTR6TWlnUXlicmFtNnVsX0NtSjFRUkRrakZQSWNCdC0yTUluejg0TlBVYjVYLVB3RFpDMHpKanp2YVRwUUZxTnhmMktXWTJLV3VfV0Jx?oc=5",
+    "source": "天气网"
+   },
+   {
+    "title": "冰雪大世界门票预售“助燃” 哈尔滨元旦假期旅游订单起量 - 中国新闻网",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IN2dEbVktTmlzQmtzMEt6dV96NElxb215WjUtUFdtMkFIaVRVUHZTQ3ZTNngxUldBaEhMbGU3OWoyMG1SczN4YXFBMWw1MGtBc2xTR200UTlaM1BSOF9MXzEtOXlzbnd0?oc=5",
+    "source": "中国新闻网"
+   }
+  ],
+  "prices": [
+   {
+    "name": "黄金（美元/盎司）",
+    "value": "3770.02"
+   },
+   {
+    "name": "美元兑人民币",
+    "value": "6.6849"
+   }
+  ],
+  "history": [
+   "2019年：新西蘭懷特島火山爆發造成至少5人死亡、27人失蹤。",
+   "2016年：南韓總統朴槿惠因崔順實事件而遭到南韓國會以234票贊成，56票反對通過彈劾案，成為南韓史上第一位任內被彈劾的總統，其總統職權立即停止，由總理黃教安暫代。",
+   "2016年：世界反運動禁藥機構在當日指稱有超過1,000名俄羅斯運動員因為在該國政府支持下而使用體育禁藥或從中受益。",
+   "2016年：時任行政長官梁振英宣佈因為家庭人理由後將於不會參加明年下一屆的行政長官選舉，並不尋求爭取連任，任期於次年6月30日完結。",
+   "2002年：尖沙咀一間酒店發生嚴重塌棚架工業意外，多名工人跌落二樓平台，一人死亡，十多人受傷。",
+   "1995年：《哥吉拉vs戴斯特洛伊亞》上映，平成哥吉拉完結。",
+   "1991年：《马斯特里赫特条约》开始运作。",
+   "1990年：團結工聯創始人萊赫·華勒沙經由直接選舉當選波蘭總統，成為東歐民主化的效仿案例。"
+  ],
+  "apod": {
+   "title": "013 White-throated kingfisher in Keoladeo National Park Photo by Giles Laurent.jpg",
+   "desc": "White-throated kingfisher (Halcyon smyrnensis) in Keoladeo National Park, India",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/013_White-throated_kingfisher_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg/960px-013_White-throated_kingfisher_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "media": "image",
+   "source": "维基共享资源 · 每日图片"
+  }
+ }
+}
