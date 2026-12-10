@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-10",
+ "no": 6,
+ "data": {
+  "weather": [
+   {
+    "city": "北京",
+    "max": -2.2,
+    "min": -6.6,
+    "desc": "中雪"
+   },
+   {
+    "city": "天津",
+    "max": 0.4,
+    "min": -4.1,
+    "desc": "小雪"
+   },
+   {
+    "city": "石家庄",
+    "max": 1.7,
+    "min": -3.2,
+    "desc": "阴"
+   },
+   {
+    "city": "太原",
+    "max": 1.7,
+    "min": -4.9,
+    "desc": "阴"
+   },
+   {
+    "city": "呼和浩特",
+    "max": -6.1,
+    "min": -18.2,
+    "desc": "小雪"
+   },
+   {
+    "city": "沈阳",
+    "max": -9.2,
+    "min": -13.8,
+    "desc": "中雪"
+   },
+   {
+    "city": "长春",
+    "max": -11.8,
+    "min": -16.8,
+    "desc": "小雪"
+   },
+   {
+    "city": "上海",
+    "max": 8.5,
+    "min": 4.2,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "南京",
+    "max": 8.3,
+    "min": 1.8,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "杭州",
+    "max": 9.5,
+    "min": 5.5,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "合肥",
+    "max": 8.6,
+    "min": 1.5,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "福州",
+    "max": 17.8,
+    "min": 15.4,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "南昌",
+    "max": 10.3,
+    "min": 6.0,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "济南",
+    "max": 2.5,
+    "min": -4.1,
+    "desc": "阴"
+   },
+   {
+    "city": "郑州",
+    "max": 10.0,
+    "min": -1.8,
+    "desc": "阴"
+   },
+   {
+    "city": "武汉",
+    "max": 9.2,
+    "min": 1.3,
+    "desc": "阴"
+   },
+   {
+    "city": "长沙",
+    "max": 10.5,
+    "min": 3.9,
+    "desc": "阴"
+   },
+   {
+    "city": "广州",
+    "max": 20.3,
+    "min": 13.2,
+    "desc": "阴"
+   },
+   {
+    "city": "深圳",
+    "max": 22.6,
+    "min": 14.8,
+    "desc": "阵雨"
+   },
+   {
+    "city": "南宁",
+    "max": 17.4,
+    "min": 11.6,
+    "desc": "阴"
+   },
+   {
+    "city": "海口",
+    "max": 24.6,
+    "min": 21.9,
+    "desc": "雷阵雨"
+   },
+   {
+    "city": "重庆",
+    "max": 12.8,
+    "min": 9.4,
+    "desc": "阴"
+   },
+   {
+    "city": "成都",
+    "max": 11.5,
+    "min": 5.6,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "贵阳",
+    "max": 8.7,
+    "min": 3.8,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "昆明",
+    "max": 18.2,
+    "min": 8.3,
+    "desc": "晴"
+   },
+   {
+    "city": "拉萨",
+    "max": 8.6,
+    "min": -3.5,
+    "desc": "阴"
+   },
+   {
+    "city": "西安",
+    "max": 7.7,
+    "min": -0.1,
+    "desc": "多云"
+   },
+   {
+    "city": "兰州",
+    "max": 2.6,
+    "min": -2.9,
+    "desc": "阴"
+   },
+   {
+    "city": "西宁",
+    "max": -1.7,
+    "min": -11.9,
+    "desc": "阴"
+   },
+   {
+    "city": "银川",
+    "max": -0.8,
+    "min": -6.9,
+    "desc": "晴间多云"
+   },
+   {
+    "city": "乌鲁木齐",
+    "max": -14.7,
+    "min": -16.8,
+    "desc": "雾"
+   },
+   {
+    "city": "三亚",
+    "max": 28.4,
+    "min": 24.4,
+    "desc": "毛毛雨"
+   }
+  ],
+  "weibo": [
+   {
+    "title": "黄仁勋年薪降至1美元",
+    "hot": 2244930
+   },
+   {
+    "title": "英雄联盟",
+    "hot": 1395469
+   },
+   {
+    "title": "解码中国能源安全底气",
+    "hot": 1296007
+   },
+   {
+    "title": "上京东和毛晓彤一起买Xiaomi 18",
+    "hot": 1294734
+   },
+   {
+    "title": "黄金",
+    "hot": 1293884
+   },
+   {
+    "title": "闻到这8种气味请立刻离开",
+    "hot": 1288533
+   },
+   {
+    "title": "学生盛饭被批评事件学校诚恳致歉",
+    "hot": 887526
+   },
+   {
+    "title": "焕新极氪009光辉定档12月17日上市",
+    "hot": 877436
+   },
+   {
+    "title": "美联储加息落地金价跳水",
+    "hot": 866504
+   },
+   {
+    "title": "云初令首日热度超逐玉",
+    "hot": 524103
+   }
+  ],
+  "news": [
+   {
+    "title": "习近平总书记重要讲话为我国文艺事业繁荣发展指明方向 - 新华网",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FTGhuSDU1aFlKdFdKRkxqWVZjVXV3anZ1VVhWbFJsZmdhbFVCbUpVZ1JkVE84eWhlM05SZXVxVHNiY0VNSm8xOER4NFItdHpMMFg1TzV5SzZtbVlVcnNTSVQ3NjY1WWgwMk5Yb0R0SEFhV0pVeHk4?oc=5",
+    "source": "新华网"
+   },
+   {
+    "title": "谷爱凌、刘亦菲、杨紫琼、王嘉尔、周杰伦、吴彦祖、林书豪等，为梁杰财发声 - 中国网新闻中心",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rMlU4SldNSjRoV3RCNTl6S3lES2ZJc1FYUVJkSHdHZ1I4SURWcU15Tl9YV3BxSEJBejZLZXdyTVhfMXZ3Q2NOTVg2MkRndFFBaE14MVdIRzJZOEFrLVp6M3ZRU0RVTFMwWFRn?oc=5",
+    "source": "中国网新闻中心"
+   },
+   {
+    "title": "习近平致电祝贺内韦斯当选连任佛得角总统 - 人民网",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4anhWXzFiR2VYZXRXbTlpTXBXNDZRdDlkQkRISVpJMlA5UjUwdG51Y1YwVE1KM0xLaGo4dmJrcUQ2TXI3VGEwalc5bUZMUDg4a01ZOUFBWlhtQ3hYUkVYNjNmU1RsRkVhUVJrTVc1bw?oc=5",
+    "source": "人民网"
+   },
+   {
+    "title": "以色列正直党与犹太宗教政党签署联合执政协议 - 新华网",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wQWJIX2JvRWlYbmF6SGtXOXVmUHlWLU9Rc19vRm9YX2RIWnlTNGxaZi12T3Q2N0JNQTVlYzdXMTBLOE5zekhnVEx2d3dOWmVITDR0QWQ0TDJWQ19aN1BTdE1uZjJSUk1ROFlHam1BZEhNVWNsQWVIZWJ3Q2hLQQ?oc=5",
+    "source": "新华网"
+   },
+   {
+    "title": "相关人士：“允许运进核武器”已被写入日本安保战略草案 - 大河财立方",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rRjdjaEV2NnVyeHJoMEtCWXBmTW5ZdExCZi1HVmRWY0JhNHpGUFNFMmo4bldiZU1laUhVaGVUVGkydUlyTGZzOUhoOE54ZVp0NzB3?oc=5",
+    "source": "大河财立方"
+   },
+   {
+    "title": "中国航展三十载：长空列阵展重器 国货同台见力量 - 央广网",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oYlJ4TUUyWlBGQi05ZURETmJwc2FqMnFONzRMQlVyNDQ0LXJRRG5BSk91TzAwSmp0RnFUN3k2Uzc1TldWendGSDE4ZWQ0VnFmUHd0NjlnS25URzRhOENmem10YThaZVl5ZExKSFFOQWM?oc=5",
+    "source": "央广网"
+   },
+   {
+    "title": "我国成功发射遥感五十六号22-27星 - 新华网客户端",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWdWaksxMUhyb0dfRkQxVXRvRDMxYjRWWGNHcGtfWmMzWW1uY2cyWHZMbkRkNXN5SkJWbEd3eWhXRkR2U21QRFNNNlZWYm1oM1ZFRjBiUmVDNzdqSUxwbHVrMFNZYTRJb3ZMRjE0N1pRNzk4WU52YkNtekVPdFpDRzVLUHBXek1TdGdHaHU3VDNBZ0ZnNGhSd2pn?oc=5",
+    "source": "新华网客户端"
+   },
+   {
+    "title": "早高峰注意！北京再迎降雪气温低迷 今晨至上午大部地区有小雪 - 天气网",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jYTF4M3ctX1B5UzBaZWJlNzNxdVpyTG5YX1pOeTBxWHAxandUMFZ5dWhIYW80NlpnSE5PZkJCOEZRWGNlWnZUZ1FqOXlqNmxWempIWjcxNks3UmdM?oc=5",
+    "source": "天气网"
+   }
+  ],
+  "prices": [
+   {
+    "name": "黄金（美元/盎司）",
+    "value": "3819.92"
+   },
+   {
+    "name": "美元兑人民币",
+    "value": "6.6856"
+   }
+  ],
+  "history": [
+   "2025年：澳大利亞施行全球首個針對青少年群體的社交媒體禁令。",
+   "2022年：摩洛哥创造非洲足球历史，淘汰葡萄牙杀入世界杯半决赛。",
+   "1997年：哈萨克斯坦迁都，阿斯塔纳取代阿拉木圖。",
+   "1996年：联合国对伊拉克实施石油换食品计划。",
+   "1996年：南非总统纳尔逊·曼德拉签署新宪法。",
+   "1993年：中華民國海軍军官尹清枫被杀害，进而引发军购丑闻。",
+   "1989年：查希亚·额勒贝格道尔吉在蒙古亲民主示威运动中成立蒙古民主联盟。",
+   "1987年：上海黄浦江上的陆家嘴轮渡站，因大雾封江导致轮渡站滞留人员过多，开航后发生人流踩踏，造成66死22伤的重大安全事故。"
+  ],
+  "apod": {
+   "title": "Vegetables Tea Fields Nilgiris Nov25 A7CR 09820-4 HDR1.jpg",
+   "desc": "Tea plantations carpet the hills of Ketti Valley, vegetable fields in the foreground, Nilgiris, Tamil Nadu, India",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Vegetables_Tea_Fields_Nilgiris_Nov25_A7CR_09820-4_HDR1.jpg/960px-Vegetables_Tea_Fields_Nilgiris_Nov25_A7CR_09820-4_HDR1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "media": "image",
+   "source": "维基共享资源 · 每日图片"
+  }
+ }
+}
