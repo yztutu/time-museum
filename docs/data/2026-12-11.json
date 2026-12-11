@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-11",
+ "no": 7,
+ "data": {
+  "weather": [
+   {
+    "city": "北京",
+    "max": -3.5,
+    "min": -11.0,
+    "desc": "阴"
+   },
+   {
+    "city": "天津",
+    "max": 0.0,
+    "min": -6.7,
+    "desc": "阴"
+   },
+   {
+    "city": "石家庄",
+    "max": 1.0,
+    "min": -4.3,
+    "desc": "雾"
+   },
+   {
+    "city": "太原",
+    "max": 2.5,
+    "min": -5.5,
+    "desc": "阴"
+   },
+   {
+    "city": "呼和浩特",
+    "max": -8.2,
+    "min": -19.4,
+    "desc": "阴"
+   },
+   {
+    "city": "沈阳",
+    "max": -10.3,
+    "min": -17.0,
+    "desc": "多云"
+   },
+   {
+    "city": "长春",
+    "max": -12.9,
+    "min": -21.3,
+    "desc": "晴"
+   },
+   {
+    "city": "上海",
+    "max": 9.3,
+    "min": 4.3,
+    "desc": "阴"
+   },
+   {
+    "city": "南京",
+    "max": 9.1,
+    "min": 2.9,
+    "desc": "阴"
+   },
+   {
+    "city": "杭州",
+    "max": 8.1,
+    "min": 5.4,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "合肥",
+    "max": 8.8,
+    "min": 3.1,
+    "desc": "阴"
+   },
+   {
+    "city": "福州",
+    "max": 15.5,
+    "min": 13.3,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "南昌",
+    "max": 10.7,
+    "min": 7.3,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "济南",
+    "max": 2.1,
+    "min": -3.6,
+    "desc": "阴"
+   },
+   {
+    "city": "郑州",
+    "max": 4.7,
+    "min": -0.2,
+    "desc": "阴"
+   },
+   {
+    "city": "武汉",
+    "max": 11.1,
+    "min": 5.9,
+    "desc": "阴"
+   },
+   {
+    "city": "长沙",
+    "max": 10.9,
+    "min": 5.3,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "广州",
+    "max": 18.8,
+    "min": 12.0,
+    "desc": "阵雨"
+   },
+   {
+    "city": "深圳",
+    "max": 18.8,
+    "min": 13.5,
+    "desc": "阵雨"
+   },
+   {
+    "city": "南宁",
+    "max": 15.6,
+    "min": 11.3,
+    "desc": "阵雨"
+   },
+   {
+    "city": "海口",
+    "max": 24.2,
+    "min": 21.2,
+    "desc": "暴雨"
+   },
+   {
+    "city": "重庆",
+    "max": 14.7,
+    "min": 10.3,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "成都",
+    "max": 9.8,
+    "min": 7.9,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "贵阳",
+    "max": 11.2,
+    "min": 3.7,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "昆明",
+    "max": 18.3,
+    "min": 8.7,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "拉萨",
+    "max": 10.7,
+    "min": -1.3,
+    "desc": "阴"
+   },
+   {
+    "city": "西安",
+    "max": 7.6,
+    "min": -0.7,
+    "desc": "阴"
+   },
+   {
+    "city": "兰州",
+    "max": 2.9,
+    "min": -4.8,
+    "desc": "阴"
+   },
+   {
+    "city": "西宁",
+    "max": 1.3,
+    "min": -12.7,
+    "desc": "阴"
+   },
+   {
+    "city": "银川",
+    "max": 0.3,
+    "min": -8.1,
+    "desc": "阴"
+   },
+   {
+    "city": "乌鲁木齐",
+    "max": -9.3,
+    "min": -15.3,
+    "desc": "雾"
+   },
+   {
+    "city": "三亚",
+    "max": 28.8,
+    "min": 24.0,
+    "desc": "毛毛雨"
+   }
+  ],
+  "weibo": [
+   {
+    "title": "DYG官宣钟意加入",
+    "hot": 1318769
+   },
+   {
+    "title": "王楚钦孙颖莎就俩就俩",
+    "hot": 905550
+   },
+   {
+    "title": "2026何以中国理想都城",
+    "hot": 680046
+   },
+   {
+    "title": "白小纯已经和好了但忘了告诉青稚",
+    "hot": 603996
+   },
+   {
+    "title": "王曼昱3比4早田希娜",
+    "hot": 536621
+   },
+   {
+    "title": "中央定调生育政策",
+    "hot": 436569
+   },
+   {
+    "title": "豫地有声",
+    "hot": 394188
+   },
+   {
+    "title": "AG钟意断开连接",
+    "hot": 389478
+   },
+   {
+    "title": "张萌问白小纯为什么不加她微信",
+    "hot": 373686
+   },
+   {
+    "title": "王祉怡终结安洗莹连胜",
+    "hot": 370189
+   }
+  ],
+  "news": [
+   {
+    "title": "习近平将赴美国出席二十国集团领导人峰会 - 新华网",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nR1l0WnFrYm12REJGMGYyamhZd3ZOUFpET1hZTTBkNmswTUZOM3VMZDNFRTl0akFLSlpVVWRnMmNyYkdUNE5mTHQ4eEhxU1NEdkh5QjVhYlNiakxzY3pzcW92Sm9PTTVJY01RSW9zS3E0bEhHX2l6UHlNbjFTRVk?oc=5",
+    "source": "新华网"
+   },
+   {
+    "title": "“领航号”破壁 崇太长江隧道贯通 - 苏州新闻",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xaUk5cHFMc2hfXzRYcWpJTVc4ellmMERuaFBvVGM2VnNnMHpMa3VsYUdQeUUtczlBcmJEei00Tm5nWmFYQ1A4cmNpZUdpN3MxLTYxTEQ5U1VZeGxzM0pCeWVn?oc=5",
+    "source": "苏州新闻"
+   },
+   {
+    "title": "中国蓝观察丨浙江径山村入选联合国“最佳旅游乡村” 这个村凭什么打动全世界？ - 新蓝网",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sbVE2NlVxYi1iWkxJZDFIYTJJdGY5WDh0MzFFdDVBejE1aUJIQk9JcjluZHZEeEpjdDFHLUljV0VqSDBVanpKNjlyNFZZRWs?oc=5",
+    "source": "新蓝网"
+   },
+   {
+    "title": "我国成功发射高分七号02卫星 - 国家航天局",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Ja08wZ3NNNmozSDVmd0FnUXplTm9ubmRRYllKWWJhcXktLWNwV0hrRzFsRGFFVHd4VnRTdXN6SHdqOGszNTNUUnJ5M0kxcTc4OF9xSGxRTm5tWTBhdENxTnIweUoyaUduakVSYXF2S3YtUQ?oc=5",
+    "source": "国家航天局"
+   },
+   {
+    "title": "数十家企业“组团出征”中国航展 江苏无锡进击空天产业赛道 - 东方财富网",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YakNvQkFpMTRYbFZfV2E1ZU9QUTVPNTZ1bnBjV09FZG0xV3hvX21wdVNkTWRlcEdmLXQ2dHhkd0RoMTZKczFJNThnQnhlLXpfZ0RoOS12d2NxOVFNQW5OSFdEMnowdw?oc=5",
+    "source": "东方财富网"
+   },
+   {
+    "title": "特习今年第四会即将登场，特朗普表示会延长对华贸易休战期 - 美国之音",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOblpVREF4S2dkVjA5dENMdzNvNXdIUTdKQ3JEMTV2ZzVjMUF2RGZPbi1rbmxpaHpOa0xrMTZtYU5aTnlaOW9MRDNsMHVJMW9xNzlRRE1fM1h6RXlMNUxzNjY4bWNheVF1dDdOemRFMl9iZjJxSjVGd2J3Z2E0UjNVR2JvdU1COVA1YndyS0JYN2hVU1VmanpsVmxzMS1sd1Q2MGE3REhab1E5MlpZRktoaWYxd01ldDA1ejRmRVNWOTZ3N3pCcHVr0gHKAUFVX3lxTFByV3JiNzF0Z0N2QzZiMS1TOUZ3bGdEbFItUTVzcktIOVE2eEMzZ004bkE4c3RBUGo3dFFaQ0YwQnk2cTJ1aE1ncV8tclFQNUlCRlNOZEctZnZOczlnOHlZWFRzQzhMNnpEdzNGbjdWNndHS3B1VEwwRWpNdjMxNEF3U3czUGktbUtkOUFVVFZ6T3pUNWJfRHNVaUs0Y2F2dUg5cXZabDZFQUd5R0pxRU05YVFnWkhwMnNPSWZ2VDhxMmJOVzlGM0VDZ0E?oc=5",
+    "source": "美国之音"
+   },
+   {
+    "title": "王毅分别同法国外长、慕安会主席会谈会见 - 习近平外交思想和新时代中国外交",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlRUx6NFZPbE5HR201am81RTFQVmk1YzFpMmRscFpiNmxtbFhNdC0tOTRyNVVrZG94XzJlUkdvRFc0YkR3ZFI3eS1aQzkwM191WElIY1g0X25Xa2pFTVBuV2FRcE1jM3hRd0ZGbnAxX2JtOE5WalE?oc=5",
+    "source": "习近平外交思想和新时代中国外交"
+   },
+   {
+    "title": "习近平《坚定信心，勇毅前行共创亚太光明未来——在亚太经合组织工商领导人峰会上的主旨演讲》单行本出版 - 新华网",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN0tBanpIcVVyZ2luRFZMczd3dWdvZmRkUTlta2pGeG1MeVlYNllnWmlKbkRueGhrRnVoOG5JVkNES1JNUElNR0w4a1VMYUxnOUNXNTBsd0dZMHphVzhmbnc1a183RW9sY1NMNkV6Um5fME9FTVpZa2tLRGNVWkFKX3J3?oc=5",
+    "source": "新华网"
+   }
+  ],
+  "prices": [
+   {
+    "name": "黄金（美元/盎司）",
+    "value": "3687.52"
+   },
+   {
+    "name": "美元兑人民币",
+    "value": "6.6882"
+   }
+  ],
+  "history": [
+   "2022年：將軍澳－藍田隧道及將軍澳跨灣連接路正式通車。",
+   "2008年：美国证券经纪人伯纳德·马多夫以证券诈欺的罪名遭到逮捕，并且以让投资者损失500亿美元以上的纪录成为历史上最大规模的庞氏骗局案例。",
+   "2006年：墨西哥總統費利佩·卡德隆下令軍隊及聯邦警察進駐米卻肯州，墨西哥毒品戰爭爆發。",
+   "2005年：澳洲雪梨郊區克羅納拉爆發的抗議活動，起因是近期針對當地居民的暴力事件，最終演變成一連串種族暴動。",
+   "2002年：聯合國大會57/129号決議通國每年5月29日為聯合國維持和平人員國際日。",
+   "2001年：中华人民共和国经过15年的谈判，正式加入世界贸易组织，这是关贸总协定／世贸历史上谈判时间最长的一次。",
+   "2000年：法国華裔作家高行健獲得诺贝尔文学奖。",
+   "1998年：泰國國際航空261號班機在素叻他尼墜毀，導致101人遇難。"
+  ],
+  "apod": {
+   "title": "Ou-Line-Series701-N12.jpg",
+   "desc": "JR East 701 series N12 electric multiple unit between Naijōshi and Kawabe on the Ōu Main Line, Japan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Ou-Line-Series701-N12.jpg/960px-Ou-Line-Series701-N12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "media": "image",
+   "source": "维基共享资源 · 每日图片"
+  }
+ }
+}
