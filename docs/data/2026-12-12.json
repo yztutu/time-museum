@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-12",
+ "no": 8,
+ "data": {
+  "weather": [
+   {
+    "city": "北京",
+    "max": -1.8,
+    "min": -9.0,
+    "desc": "阴"
+   },
+   {
+    "city": "天津",
+    "max": 1.6,
+    "min": -2.2,
+    "desc": "阴"
+   },
+   {
+    "city": "石家庄",
+    "max": 1.5,
+    "min": -3.0,
+    "desc": "阴"
+   },
+   {
+    "city": "太原",
+    "max": 3.1,
+    "min": -1.8,
+    "desc": "阴"
+   },
+   {
+    "city": "呼和浩特",
+    "max": -3.2,
+    "min": -14.9,
+    "desc": "阴"
+   },
+   {
+    "city": "沈阳",
+    "max": -9.6,
+    "min": -19.0,
+    "desc": "阴"
+   },
+   {
+    "city": "长春",
+    "max": -10.9,
+    "min": -19.9,
+    "desc": "多云"
+   },
+   {
+    "city": "上海",
+    "max": 12.4,
+    "min": 8.2,
+    "desc": "阵雨"
+   },
+   {
+    "city": "南京",
+    "max": 9.8,
+    "min": 4.3,
+    "desc": "小雨"
+   },
+   {
+    "city": "杭州",
+    "max": 13.4,
+    "min": 7.3,
+    "desc": "小雨"
+   },
+   {
+    "city": "合肥",
+    "max": 8.5,
+    "min": 5.3,
+    "desc": "阵雨"
+   },
+   {
+    "city": "福州",
+    "max": 19.1,
+    "min": 13.7,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "南昌",
+    "max": 10.5,
+    "min": 8.3,
+    "desc": "阵雨"
+   },
+   {
+    "city": "济南",
+    "max": 1.7,
+    "min": -3.3,
+    "desc": "中雪"
+   },
+   {
+    "city": "郑州",
+    "max": 1.6,
+    "min": 0.0,
+    "desc": "中雪"
+   },
+   {
+    "city": "武汉",
+    "max": 7.0,
+    "min": 5.2,
+    "desc": "阵雨"
+   },
+   {
+    "city": "长沙",
+    "max": 9.1,
+    "min": 7.1,
+    "desc": "阵雨"
+   },
+   {
+    "city": "广州",
+    "max": 22.1,
+    "min": 13.1,
+    "desc": "阵雨"
+   },
+   {
+    "city": "深圳",
+    "max": 22.1,
+    "min": 14.3,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "南宁",
+    "max": 16.8,
+    "min": 13.2,
+    "desc": "雷阵雨"
+   },
+   {
+    "city": "海口",
+    "max": 28.3,
+    "min": 22.3,
+    "desc": "阵雨"
+   },
+   {
+    "city": "重庆",
+    "max": 10.9,
+    "min": 9.7,
+    "desc": "阵雨"
+   },
+   {
+    "city": "成都",
+    "max": 10.4,
+    "min": 7.8,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "贵阳",
+    "max": 12.6,
+    "min": 3.7,
+    "desc": "阵雨"
+   },
+   {
+    "city": "昆明",
+    "max": 17.2,
+    "min": 9.8,
+    "desc": "毛毛雨"
+   },
+   {
+    "city": "拉萨",
+    "max": 10.3,
+    "min": -1.2,
+    "desc": "阴"
+   },
+   {
+    "city": "西安",
+    "max": 3.0,
+    "min": 1.2,
+    "desc": "阵雪"
+   },
+   {
+    "city": "兰州",
+    "max": 2.9,
+    "min": -3.6,
+    "desc": "阴"
+   },
+   {
+    "city": "西宁",
+    "max": -0.2,
+    "min": -7.5,
+    "desc": "小雪"
+   },
+   {
+    "city": "银川",
+    "max": 2.1,
+    "min": -5.3,
+    "desc": "阴"
+   },
+   {
+    "city": "乌鲁木齐",
+    "max": -9.6,
+    "min": -15.0,
+    "desc": "雾"
+   },
+   {
+    "city": "三亚",
+    "max": 28.7,
+    "min": 23.9,
+    "desc": "毛毛雨"
+   }
+  ],
+  "weibo": [
+   {
+    "title": "近十年真爆剧仅15部",
+    "hot": 1183437
+   },
+   {
+    "title": "四级翻译",
+    "hot": 836744
+   },
+   {
+    "title": "中国经济主动背后的三大趋势",
+    "hot": 681517
+   },
+   {
+    "title": "金价60多年来罕见大跌",
+    "hot": 456288
+   },
+   {
+    "title": "狂徒末路",
+    "hot": 393651
+   },
+   {
+    "title": "王楚钦vs邱党",
+    "hot": 389706
+   },
+   {
+    "title": "宇闪2双12爆笑开播",
+    "hot": 359638
+   },
+   {
+    "title": "黄景瑜听王楚然唱歌表情",
+    "hot": 337864
+   },
+   {
+    "title": "佛山音乐节",
+    "hot": 330896
+   },
+   {
+    "title": "孙颖莎比赛",
+    "hot": 328968
+   }
+  ],
+  "news": [
+   {
+    "title": "VOA今日焦点 (2026年12月11日) 特朗普总统将在G20期间 与中国国家主席习近平会晤 - 美国之音",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95MkVaX19Za1lVMV9vZDJtaWNXN19XY3NLSjVnZDZzSkJkNFplWE1Pbl9HMndJaGx0V214QUFBY2x2MFVGTEF4YmJjWl93VE4xTjByTkR0Z1F3Mlh5UzJXckZyVWZENktQZ21n0gFuQVVfeXFMT2wyTEstaXk5MFpVakNhX3hqMFM4OXFUU2ZBZ0FLXzFNYnBNajVzblRURnlVRlFDZ0luczJxQVpHN0ZzVTloYW80TUxmeHNmbUducEotekxTbndKZ2VsMkhUS0Z5bEhrajNmWnY4SUE?oc=5",
+    "source": "美国之音"
+   },
+   {
+    "title": "海外专家：中国入世25年走出全球开放样本 - 中国新闻网",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mVEVtYWJ1cVNYeHNhRnVpaXNKdnc3bjZkektnUVJJb3RobWRXeGV4MHZBUDJOcHZzeDNfMi11eGNScDhQSXpyQWlfRF9KeHQ3aEE2Y3o0M0lzQzBXZnlodXZWU1Q3clVpcEMwS2Q4RFlxWXR3NUE?oc=5",
+    "source": "中国新闻网"
+   },
+   {
+    "title": "加迪·艾森科特：成功取代内塔尼亚胡的以色列新总理 - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zX3lmTTl5Q21fWkxWLUZqZnlrc0lQc2pUT1lCc04tU0o2bExZbEJtVXBhWkNhNElYZjdVXzRLT1NTb1Z0Vi1PcGtwdVNLTWVrZ2duSFFOTEcwSU5kb1BWaFFZaWFqMVXSAWxBVV95cUxNbWZ6WTlXa3FiRkh0WmxKOE9JR2RjUEdWeXJkVDFId3VsbmV5V1ZuQW5nUU5xemx3bzVyNk4zVlhaNTlKUUFhekliVDVld0xpZEFZbWFzbWt1bV82YjdLQ1RWTURRbUxReHpCY0k?oc=5",
+    "source": "BBC"
+   },
+   {
+    "title": "纽约家事法庭审理梁杰财案两未成年被告：13岁被告免出庭，15岁被告审理或延期 - 紫牛新闻",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBibnAxbkFvTzluYTN0Nk54MmVaVHQwV25YdkNCMWtsc3Q4TVkyc1g0WWF4cTRvQVFWRHA4UnBJaWg0LWlRTk9PcHBReTAyaThSUUtFTjNmanl3YWJmQWp6YkNzcW5nTFdpSGc?oc=5",
+    "source": "紫牛新闻"
+   },
+   {
+    "title": "河北侦破一起非法生产销售兽用麻醉剂案 - 法治网",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sNjFqSm96cFZPZ1czeEEzTWhNSVN3YjF6eU9uclI3WGcwd2JoUERVai0wNnNJU1ExOWR4cXJ1dVRjOTg3RFdKS0dILWlMWXpGRFpKMUh3eGhxajNhNlRmVWRRNERScGQ5LWpsRjJGRnJVWENYV0E3TnVBTjJab3M?oc=5",
+    "source": "法治网"
+   },
+   {
+    "title": "谷爱凌宣传封面被撤？波司登回应 - 观察者网",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jdEtnaDVLWHdPeG5kbk93S2FDMHY5ZktHMWh0dUg5UDNkNklsejc5LWRJSkJmN1lxTVY5aGxfc1NhaGsxQllNRE9nWHo4RXZSbmlnekhTNTBHLTVEelRGNUtLWjg?oc=5",
+    "source": "观察者网"
+   },
+   {
+    "title": "中国气象局启动重大气象灾害（暴雪、低温、冰冻）Ⅲ级应急响应 - 中国科技网",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IVko4N29haG1leXNhUEZ3elFsdDRrTnB4Skl3R2pTdS1yWl9aU21OX2QwR09aWWR4Z2hlTjd2MGdMTXowejNkLTl3RjdYaElfcjVld1I0Y0h5ejR5NURXLUF0ZGhOTGNuYklmTXNQYkI?oc=5",
+    "source": "中国科技网"
+   },
+   {
+    "title": "我国新增4个联合国旅游组织“最佳旅游乡村” - 中青在线",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZNlpLeEhrV18xYmRnS0gteVRzcDJGbldJX2pqQmRteExCRE05YXZ3Yk42WjBOekh6RGU4V0dzYWhUbUFqVUhBRTA3UV9Eb1JCVmFLSTNQcTVFOGRiQ0hsUDVLenVFZkJLUVlDOS05eVJBQk5YU3Nyd3ZB?oc=5",
+    "source": "中青在线"
+   }
+  ],
+  "prices": [
+   {
+    "name": "黄金（美元/盎司）",
+    "value": "3731.42"
+   },
+   {
+    "name": "美元兑人民币",
+    "value": "6.6920"
+   }
+  ],
+  "history": [
+   "2021年：在季末的阿布達比大獎賽中，馬克斯·維斯塔潘在最後一圈超越路易斯·漢米爾頓成為世界車手冠軍。",
+   "2020年：被中华民国国家通讯传播委员会裁定不获換照的中天新闻台正式停播，结束26年的电视广播历史。",
+   "2015年：联合国气候变化框架公约下的《巴黎协定》正式生效。",
+   "2012年：北朝鲜成功发射光明星3号卫星。",
+   "2010年：中国首个极深地下实验室中国锦屏地下实验室投入使用。",
+   "2010年：由包括复旦大学学生在内的18人组成的登山队在黄山迷路，黄山民警张宁海在搜救时殉职，而登山队员获救后态度冷漠，是为复旦黄山门事件或复旦十八驴事件。",
+   "2009年：香港奧運足球代表隊於2009年東亞運動會足球比賽決賽於互射十二碼階段擊敗日本國家足球隊，歷史性首次贏得國際性綜合體育項目冠軍。",
+   "2006年：日本線上影片分享網站《NICONICO動畫（暫定版）》開放測試瀏覽。"
+  ],
+  "apod": {
+   "title": "Stargazer and Pegasus F43 in flight over Atlantic (KSC-20161212-PH LAL01 0009).jpg",
+   "desc": "The Lockheed L-1011 TriStar Stargazer aircraft of Orbital ATK flying over the Atlantic Ocean offshore from Daytona Beach, Florida. The aircraft carries a Pegasus XL rocket with eight satellites of the Cyclone Global Navigation Satellite System.",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Stargazer_and_Pegasus_F43_in_flight_over_Atlantic_%28KSC-20161212-PH_LAL01_0009%29.jpg/960px-Stargazer_and_Pegasus_F43_in_flight_over_Atlantic_%28KSC-20161212-PH_LAL01_0009%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "media": "image",
+   "source": "维基共享资源 · 每日图片"
+  }
+ }
+}
